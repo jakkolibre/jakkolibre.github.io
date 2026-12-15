@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jakko Libreros — Work in Progress</title>
+  <style>
+    :root { --bg: #FFFFFF; --ink: #141413; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: var(--bg); color: var(--ink); font-family: "Courier New", Courier, monospace;
+      height: 100vh; width: 100vw; overflow: hidden; display: flex; flex-direction: column;
+      justify-content: space-between; padding: 2rem; user-select: none;
+    }
+    header, footer { display: flex; justify-content: space-between; align-items: center; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; }
+    h1 { font-size: 0.95rem; font-weight: 700; letter-spacing: 0.08em; }
+    main {
+      flex: 1; display: flex; align-items: center; justify-content: center;
+    }
+    .status-frame {
+      border: 1.5px solid var(--ink);
+      padding: 2rem 3rem;
+      text-align: center;
+      background: #FFFFFF;
+      box-shadow: 6px 6px 0px var(--ink);
+      position: relative;
+    }
+    .status-tag {
+      font-size: 0.7rem;
+      letter-spacing: 0.14em;
+      opacity: 0.75;
+      margin-bottom: 0.5rem;
+      text-transform: uppercase;
+    }
+    .status-title {
+      font-size: 1.05rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    footer a { color: var(--ink); text-underline-offset: 3px; }
+    @media (max-width: 640px) {
+      body { padding: 1.25rem; }
+      header, footer { flex-direction: column; align-items: flex-start; gap: 0.5rem; }
+      .status-frame { padding: 1.5rem 2rem; width: 100%; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>JAKKO LIBREROS</h1>
+    <span>MEDELLÍN, COLOMBIA</span>
+  </header>
+
+  <main>
+    <div class="status-frame">
+      <div class="status-tag">00:00 // STATUS</div>
+      <div class="status-title">WORK IN PROGRESS</div>
+    </div>
+  </main>
+
+  <footer>
+    <span>ARCHIVE IN PREPARATION</span>
+    <a href="mailto:jlibre2683@gmail.com">JLIBRE2683@GMAIL.COM</a>
+  </footer>
+</body>
+</html>
